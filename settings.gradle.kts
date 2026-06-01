@@ -1,0 +1,1 @@
+rootProject.name = "baitapbuoi17-gioi2"
